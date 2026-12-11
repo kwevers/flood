@@ -1,4 +1,4 @@
-FROM registry.fedoraproject.org/fedora-minimal:44
+FROM quay.io/fedora/fedora-minimal:latest@sha256:eb8355090c51ebf77f3d76b9bdfc554942791bac4057dcbf656db8d8cd87e268
 
 # Install nodejs and deps
 RUN set -x \
